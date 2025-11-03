@@ -1,10 +1,10 @@
 
 #include <iostream>
 #include <fstream>
-#include <string>
 
 using namespace std;
 int main()
+
 {
 	string filename = "Text.txt"
 		ofstream outFile(filename);
@@ -12,5 +12,9 @@ int main()
 		cerr << "Error opening file: " << filename << endl;
 		return 1;
 	}
+	outFile << "Hello" << endl;
+
+	outFile.close();
+
 	return 0;
 }
